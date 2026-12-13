@@ -6,7 +6,7 @@ PK = Primary Key; FK = Foreign Key;
 
 1. Marketplace source data
 
-Table| Column| Key| Meaning| Required
+| Table | Column| Key| Meaning| Required
 APPLICATIONS| app_id| PK| Marketplace listing identifier| Yes
 | headline| | Listing title| No
 | price_gel| | Listed price in GEL| Yes
@@ -35,5 +35,5 @@ VEHICLES| id| PK| Vehicle identifier| Yes
 | vehicle_type_id| FK| Vehicle classification| Yes
 COMPATIBILITY| app_id| FK| Related marketplace listing| Yes
 | vehicles_id| FK| Compatible vehicle| Yes
-| bottom_year| | First compatible year| Yes
+| bottom_year| | First compatible year | Yes
 | top_year| | Last compatible year| Yes
