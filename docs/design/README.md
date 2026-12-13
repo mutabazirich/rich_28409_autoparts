@@ -48,3 +48,59 @@ The following documents and diagrams will be developed:
 - "data_dictionary.md" — Definitions of entities, attributes, keys, required fields and uniqueness requirements.
 
 The logical design will guide the implementation of the Oracle Database 21c tables in Phase IV.
+
+# Phase VII – Final Documentation and Innovation
+**Project:** Auto Parts Management System  
+**Student:** Rich Mutabazi
+**Student ID:** 28409  
+**Group:** D  
+
+## 1. Project summary
+The Auto Parts Management System is designed to organise spare-parts information, vehicle compatibility, suppliers, purchases, sales and stock movements in Oracle Database 21c. The project uses a marketplace dataset as its source for product/listing information. Demonstration purchase and sales transactions are synthetic and must not be presented as real source-dataset transactions.
+
+## 2. Database implementation
+The Phase IV implementation package defines these operational tables:
+- PART_CATEGORIES
+- PARTS
+- VEHICLES
+- PART_COMPATIBILITY
+- SUPPLIERS
+- PURCHASES
+- PURCHASE_DETAILS
+- SALES
+- SALE_DETAILS
+- INVENTORY_MOVEMENTS
+
+It also defines three reporting views: VW_PART_STOCK, VW_SALES_SUMMARY and VW_PURCHASE_SUMMARY. Confirm that these scripts have been successfully executed in the project PDB before claiming implementation is complete.
+
+## 3. PL/SQL implementation
+Phases V and VI provide the planned procedures, functions, package, cursor, analytics, validation rules, holiday handling and audit triggers. Record the actual execution results and screenshots in the repository. Do not claim a routine or trigger works until it has been run successfully in Oracle 21c.
+
+## 4. Innovation
+The innovation is an Auto Parts Inventory and Sales Intelligence Dashboard prototype built in Oracle APEX. The current hosted APEX workspace contains demonstration SQL-query data and provides:
+- Parts Inventory report
+- Low Stock Alerts report
+
+**Integration status:** The hosted APEX workspace is separate from the local Oracle 21c database. The current reports use demonstration rows, not the project's live Oracle tables. Therefore, describe this as a working dashboard prototype, not a completed live database integration. A database connection or supported data-sync method is still required for live integration.
+
+## 5. Testing and evidence
+Add genuine screenshots showing:
+1. Oracle connection and project PDB name.
+2. Successful table creation and row counts.
+3. The three reporting views.
+4. Successful PL/SQL procedure/function/package tests.
+5. Trigger and audit-log tests, including allowed and rejected cases where applicable.
+6. APEX Parts Inventory report.
+7. APEX Low Stock Alerts report.
+8. APEX application navigation showing both pages.
+
+Use `docs/phase7/evidence_log.md` to record filenames, dates and what each screenshot proves.
+
+## 6. Limitations
+- The APEX prototype currently uses sample data.
+- Purchase and sales demonstration rows are synthetic.
+- Live APEX-to-local-Oracle connectivity is not yet established.
+- Final schema consistency must be checked against the approved Phase II ERD and data dictionary.
+
+## 7. Conclusion
+The project demonstrates a relational auto-parts management design, Oracle SQL/PLSQL implementation work and an APEX dashboard prototype. The final defence should clearly distinguish completed and verified database features from prepared scripts and prototype-only features.
