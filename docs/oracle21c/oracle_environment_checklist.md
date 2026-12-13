@@ -22,5 +22,5 @@ lsnrctl status
 
 5. Record the actual listener port and registered services.
 6. Confirm you are connected as SYSDBA to the correct CDB before running any CDB-level command.
-7. Do not create the project PDB until the required naming convention has been calculated and checked against the 30-character limit.
+7. Do not create the project PDB until the required naming convention has been calculated and checked against the 30-character limit. Which has already been done.
 
