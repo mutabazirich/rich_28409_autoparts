@@ -33,3 +33,4 @@ this file contains innovation used in this project.
 
 <img width="1366" height="604" alt="image" src="https://github.com/user-attachments/assets/1ae99ea2-1ca5-433b-9bdd-c7a188ce9b35" />
 
+https://oracleapex.com/ords/r/richautoautoparts/auto-parts-dashboard/running-low-parts?session=10354826310157
